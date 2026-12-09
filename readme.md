@@ -436,7 +436,7 @@ MoE 的训练过程：
 ### 完整的训练流程
 
 该项目所需要的数据仅为 800M 的预训练 `data/raw/pretrain_clean.jsonl`，和 3000 条 SFT 环节的 `data/raw/qa_no_think.jsonl`。
-下载地址见 huggingface 数据集 [Rtomic](https://huggingface.co/datasets/sunbjt/Rtomic) 项目。
+下载地址见魔搭社区（ModelScope，大陆下载推荐）[sunbjt/data-stat-llm-lab](https://modelscope.cn/datasets/sunbjt/data-stat-llm-lab) 。
 
 经过分词、预训练、微调、推理、R Web UI 服务部署：
 
